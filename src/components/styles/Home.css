@@ -1,0 +1,100 @@
+/* Home.css */
+
+/* Unique class for the main container */
+
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 40px;
+    background-color: #000000;
+    color: #fffdfd;
+    min-height: 100vh; /* Ensure it covers the full viewport height */
+}
+
+/* Unique class for the heading */
+.home-heading {
+    font-size: 2.5rem;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Unique class for the paragraph */
+.home-paragraph {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    max-width: 700px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Unique class for the posts container */
+.posts-container {
+    width: 100%;
+    max-width: 800px;
+    padding: 0 15px; /* Add some padding for better view on small screens */
+}
+
+/* Unique class for each post */
+.post {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Unique class for post title */
+.post-title {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Unique class for post content */
+.post-content {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Unique class for post date */
+.post-date {
+    font-size: 1rem;
+    color: #999;
+}
+
+/* Mobile view styles */
+@media (max-width: 768px) {
+    .home-heading {
+        font-size: 2rem;
+    }
+
+    .home-paragraph {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .posts-container {
+        padding: 0 10px;
+    }
+
+    .post {
+        padding: 15px;
+    }
+
+    .post-title {
+        font-size: 1.5rem;
+    }
+
+    .post-content {
+        font-size: 1rem;
+    }
+
+    .post-date {
+        font-size: 0.9rem;
+    }
+}

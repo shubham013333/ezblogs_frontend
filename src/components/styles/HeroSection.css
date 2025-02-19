@@ -1,0 +1,121 @@
+   /* frontend/src/components/HeroSection.css */
+
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 57vh;
+    width: 100%;
+    /*background-image: url('/src/components/img/ez-hero.jpg'); *//* Replace with your image URL */
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    background-color: #1e1e1e;
+    text-align: center;
+    position: relative;
+    scroll-behavior: smooth;
+   
+}
+
+.hero-content {
+    z-index: 1; /* Ensure the content is above any overlay */
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    background-color: #de4f17;
+    padding: 15px 25px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Subscription Form Styles */
+.subscription-container {
+    margin-top: 2rem;
+}
+
+.subscription-heading {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+}
+
+.subscription-form {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.subscription-form input {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.subscription-form button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #ff5a5f;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.subscription-form button:hover {
+    background-color: #e14d4d;
+}
+
+/* Responsive styles for mobile view */
+@media (max-width: 768px) {
+    .hero-section {
+        height: 65vh; /* Adjust height for mobile view */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 2rem; /* Smaller font size for mobile view */
+    }
+
+    .hero-content p {
+        font-size: 1rem; /* Smaller font size for mobile view */
+        display: none; /* Hide paragraph content on mobile view */
+    }
+
+    .hero-button {
+        display: none; /* Hide button on mobile view */
+    }
+
+    .subscription-container {
+        margin-top: 1rem;
+    }
+
+    .subscription-heading {
+        font-size: 1.5rem;
+    }
+
+    .subscription-form input {
+        font-size: 0.8rem;
+    }
+
+    .subscription-form button {
+        font-size: 0.7rem;
+    }
+}

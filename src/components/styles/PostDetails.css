@@ -1,0 +1,28 @@
+/* PostDetails.css */
+
+.post-details {
+    padding: 50px 20px;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.post-details h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #e14d4d;
+    text-align: center;
+      
+      
+}
+
+.post-details p {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.post-details .post-date {
+    color: #999;
+    font-size: 0.9rem;
+}
