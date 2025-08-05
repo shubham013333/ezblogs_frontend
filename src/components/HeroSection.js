@@ -4,26 +4,36 @@ import './styles/HeroSection.css';
 
 function HeroSection() {
     const [email, setEmail] = useState('');
-    const [message, setMessage] = useState('');  // To display success/failure messages
+    const [message, setMessage] = useState('');
+    const [messageType, setMessageType] = useState(''); // 'success' or 'error'
 
     const handleSubscribe = async (e) => {
         e.preventDefault();
+        setMessage('');
+        setMessageType('');
+
         try {
-            // Make a POST request to the Django backend
             const response = await axios.post('http://localhost:8000/api/subscribe/', { email });
-            setMessage(response.data.message);  // Show success message from the server
+            setMessage(response.data.message);
+            setMessageType('success');
         } catch (error) {
-            setMessage('Subscription failed. Please try again.');
+            if (error.response && error.response.data && error.response.data.email) {
+                setMessage(`Error: ${error.response.data.email[0]}`);
+            } else {
+                setMessage('Subscription failed. Please try again.');
+            }
+            setMessageType('error');
         }
-        setEmail('');  // Clear the input field after submission
+
+        setEmail(''); // Clear the input field
     };
 
     return (
         <div className="hero-section">
             <div className="hero-content">
-                <h1 className="home-heading">Coder10x    </h1>
+                <h1 className="home-heading">Coder10x</h1>
                 <p className="home-paragraph">Insightful Reads, Anytime, Anywhere. Discover Your Next Favorite Blog!</p>
-                
+
                 <div className="subscription-container">
                     <h2 className="subscription-heading">Subscribe for Updates</h2>
                     <form className="subscription-form" onSubmit={handleSubscribe}>
@@ -36,7 +46,17 @@ function HeroSection() {
                         />
                         <button type="submit">Subscribe</button>
                     </form>
-                    {message && <p className="subscription-message">{message}</p>}  {/* Display success/failure messages */}
+
+                    {/* Message UI */}
+                    {message && (
+                        <p
+                            className={`subscription-message ${
+                                messageType === 'success' ? 'success' : 'error'
+                            }`}
+                        >
+                            {message}
+                        </p>
+                    )}
                 </div>
             </div>
         </div>

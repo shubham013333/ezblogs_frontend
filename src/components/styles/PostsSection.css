@@ -9,7 +9,7 @@
     text-align: center;
     font-size: 3rem;
     margin-bottom: 40px;
-    color: #ff5a5f;
+    color: #407ec9;
 }
 
 .posts-grid {
@@ -40,7 +40,7 @@
 
 .read-more {
     text-decoration: none;
-    color: #ff5a5f;
+    color: #407ec9;
     font-weight: 500;
     transition: color 0.3s ease;
 }

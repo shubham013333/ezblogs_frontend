@@ -1,28 +1,50 @@
-/* PostDetails.css */
-
 .post-details {
-    padding: 50px 20px;
-    background-color: #1e1e1e;
-    color: white;
+    max-width: 800px;
+    margin: 100px auto 50px; /* Push down from navbar */
+    padding: 20px;
+    font-family: "Segoe UI", sans-serif;
+    background: #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
-.post-details h2 {
-    font-size: 2.5rem;
+.post-title {
+    font-size: 2rem;
     margin-bottom: 20px;
-    color: #e14d4d;
-    text-align: center;
-      
-      
+    color: #407ec9;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
 }
 
-.post-details p {
-    font-size: 1.2rem;
-    color: #ffffff;
-    margin-bottom: 20px;
-    text-align: center;
+.post-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #fffefe;
+    margin-bottom: 16px;
 }
 
-.post-details .post-date {
-    color: #999;
+.post-content h2 {
+    font-size: 1.5rem;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #1e1e1e;
+}
+
+.post-content ul,
+.post-content ol {
+    margin: 10px 0 20px 40px;
+    font-size: 1.05rem;
+}
+
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.post-date {
     font-size: 0.9rem;
+    color: #777;
+    margin-top: 30px;
 }

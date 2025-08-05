@@ -5,6 +5,8 @@ import HeroSection from './components/HeroSection';
 import PostsSection from './components/PostsSection';
 import PostDetails from './components/PostDetails';
 import Footer from './components/Footer';
+import BlogDetails from "./components/BlogDetails";
+import BlogList from "./components/BlogList";
 import './App.css';
 import BubbleSort from './components/visualizer/BubbleSort';
 function App() {
@@ -18,13 +20,17 @@ function App() {
             <>
               <HeroSection />  {/* Handles the subscription logic */}
               <PostsSection />
-              <Footer />
+              
             </>
           } 
-        />
+        /><Route path="/blog" element={<BlogList />} />
         <Route path="/posts/:id" element={<PostDetails />} /> {/* Route to PostDetails */}
         <Route path="/visualizer/bubble-sort" component={BubbleSort} />
+        <Route path="/blog/:id" element={<BlogDetails />} />
+        
+        
       </Routes>
+      <Footer />
     </Router>
   );
 }

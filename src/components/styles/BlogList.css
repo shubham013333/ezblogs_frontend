@@ -1,0 +1,105 @@
+.blog-list-container {
+    max-width: 1000px;
+    margin: 100px auto 50px;
+    padding: 20px;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Search Bar */
+.search-container {
+    margin-bottom: 30px;
+}
+
+.search-container input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-container input:focus {
+    border-color: #407ec9;
+    box-shadow: 0 0 5px rgba(64, 126, 201, 0.3);
+}
+
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Blog Card */
+.blog-card {
+    background: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.blog-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    color: #518de7;
+}
+
+.blog-date {
+    font-size: 0.85rem;
+    color: #fbfafa;
+    margin-bottom: 12px;
+}
+
+.blog-excerpt {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #f6f7f7;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    margin-top: auto;
+    color: #407ec9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+.pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.pagination button {
+    margin: 0 5px;
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.pagination button:hover {
+    background: #407ec9;
+    color: #fff;
+}
+
+.pagination button.active {
+    background: #407ec9;
+    color: #fff;
+    font-weight: bold;
+}
+
+.pagination button:disabled {
+    background: #eee;
+    cursor: not-allowed;
+}

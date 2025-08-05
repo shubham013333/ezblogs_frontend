@@ -9,22 +9,50 @@ function Navbar() {
         setIsOpen(!isOpen);
     };
 
+    const closeMenu = () => {
+        setIsOpen(false);
+    };
+
     return (
         <nav className="navbar">
-            <div className="navbar-logo">
-            Coder<span className='navbar-f'>10x</span>
-            </div>
-            <div className={`navbar-links ${isOpen ? 'active' : ''}`}>
-                <ul>
-                    <li><button type="submit" className="subscribe-btn">Subscribe</button></li>
-                    <li><Link to="/blog">Blogs</Link></li>
-                    <li><Link to="/blog">Portfolio</Link></li>
-                </ul>
-                    
-    
-            </div>
-            <div className="navbar-hamburger" onClick={toggleMenu}>
-                <i className={isOpen ? "fas fa-times" : "fas fa-bars"}></i>
+            <div className="navbar-container">
+                {/* Logo */}
+                <div className="navbar-logo">
+                    Coder<span className="navbar-f">10x</span>
+                </div>
+
+                {/* Menu Links */}
+                <div className={`navbar-links ${isOpen ? 'active' : ''}`}>
+                    <ul>
+                        <li>
+                           <Link
+                            to="/blog"
+                            className="subscribe-btn"
+                            onClick={closeMenu}
+                        >
+                            Explore
+                        </Link>
+                        </li>
+                        <li>
+                            <Link to="/" onClick={closeMenu}>Home</Link>
+                        </li>
+                        <li>
+                           <li>
+    <a
+        href="https://thinkvireo.com/"
+        onClick={closeMenu}
+    >
+        Think Vireo
+    </a>
+</li>
+                        </li>
+                    </ul>
+                </div>
+
+                {/* Hamburger Icon */}
+                <div className="navbar-hamburger" onClick={toggleMenu}>
+                    {isOpen ? '✖' : '☰'}
+                </div>
             </div>
         </nav>
     );
